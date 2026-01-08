@@ -24,16 +24,62 @@
             <a href="#home">Home</a>
             <a href="#about">Tentang Kami</a>
             <a href="#menu">Menu</a>
+            <a href="#products">produk</a>
             <a href="#contact">Kontak</a>
     </div>
 
     <div class="navbar-extra">
-        <a href="#" id="search"><i data-feather="search"></i></a>
-        <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+        <a href="#" id="search-button"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart-button"><i data-feather="shopping-cart"></i></a>
         <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
     </div>
+    <!-- search for start -->
+<div class="search-form">
+ <input type="search" id="search-box" placeholder="search here...">
+ <label for="search-box"><i data-feather="search"></i></label>
+ </div>
+ 
+  <!-- search for start -->
+   <!-- shopping-card start -->
+    <div class="shopping-cart">
+      <div class="cart-item">
+      <img src="img/1.png" alt="product1">
+      <div class="item-detail">
+        <h3>Product 1</h3>
+        <div class="item-price">IDR 150K</div>
+        </div>
+        <i data-feather="trash-2" class="remove-item"></i>
+      </div>
+      <div class="cart-item">
+      <img src="img/2.png" alt="product1">
+      <div class="item-detail">
+        <h3>Product 1</h3>
+        <div class="item-price">IDR 150K</div>
+        </div>
+        <i data-feather="trash-2" class="remove-item"></i>
+      </div>
+      <div class="cart-item">
+      <img src="img/3.png" alt="product1">
+      <div class="item-detail">
+        <h3>Product 1</h3>
+        <div class="item-price">IDR 150K</div>
+        </div>
+        <i data-feather="trash-2" class="remove-item"></i>
+      </div>
+      <div class="cart-item">
+      <img src="img/4.png" alt="product1">
+      <div class="item-detail">
+        <h3>Product 1</h3>
+        <div class="item-price">IDR 150K</div>
+        </div>
+        <i data-feather="trash-2" class="remove-item"></i>
+      </div>
+      </div>
+      
+    <!-- shopping-card end -->
     </nav>
   <!-- nav bar end -->
+
   
   <!-- hero section start-->
       <section class="hero" id="home">
@@ -51,61 +97,301 @@
 
         <div class="row">
           <div class="about-img">
-          <img src="img/Untitled design (4).jpg"alt="Tentang Kami">  
+          <img src="img/download (12).jpeg"alt="Tentang Kami">  
         </div>
         <div class="content">
-        <h3> Mengapa Beautiful flowers pilihan tepat untuk anda</h3>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, doloribus reprehenderit accusantium adipisci repudiandae deleniti.lorem20</p>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque qui ipsam enim ab natus praesentium dolor corporis vel a eos.</p>
+        <h3> Mengapa Aisha flowers pilihan tepat untuk anda</h3>
+        <p>Aisha Flowers menawarkan bunga segar berkualitas dengan rangkaian yang rapi dan elegan, cocok untuk berbagai momen spesial. Setiap produk dirancang untuk menyampaikan perasaan dengan indah dan berkesan.</p>
+        <p>Selain itu, pelayanan yang cepat dan ramah membuat proses pemesanan menjadi mudah dan nyaman, sehingga Anda tidak perlu ragu memilih Aisha Flowers.</p>
         </div>
         </div>
     </section>
       <!--about section end  -->
 
       <!-- menusection start -->
-      <section id="menu" class="menu">
-      <h2><span>menu </span>Kami</h2>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis iste similique debitis, ea ipsum nulla?</p>
+    <section class="menu" id="menu">
+    <h1 class="heading">latest <span>products</span></h1>
 
-      <div class="row">
-        <div class="menu-card">
-        <img src="img/menu/1.jpg" alt="lily" class="menu-card-img">
-        <h3 class="menu-card-title">- Rose</h3>
-        <p class="menu-card-price">IDR 100k</p>
+    <div class="box-container">
+
+        <!-- PRODUCT 1 -->
+        <div class="box">
+            <span class="discount">-10%</span>
+
+            <div class="image">
+                <img src="img/menu/1.jpg" alt="Red Rose Bouquet">
+
+                <div class="product-bar">
+                    <h3>Red Rose Bouquet</h3>
+                </div>
+
+                <div class="icons">
+                    <a href="#" class="fas fa-eye"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="price">270k <span>300k</span></div>
+                <a href="#" class="cart-btn">add to cart</a>
+            </div>
         </div>
-        <div class="menu-card">
-        <img src="img/menu/2.jpg" alt="lily" class="menu-card-img">
-        <h3 class="menu-card-title">- Tulip</h3>
-        <p class="menu-card-price">IDR 200k</p>
+
+        <!-- PRODUCT 2 -->
+        <div class="box">
+            <span class="discount">-10%</span>
+
+            <div class="image">
+                <img src="img/menu/2.jpg" alt="Pink Rose Bouquet">
+
+                <div class="product-bar">
+                    <h3>Pink Rose Bouquet</h3>
+                </div>
+
+                <div class="icons">
+                    <a href="#" class="fas fa-eye"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="price">252k <span>280k</span></div>
+                <a href="#" class="cart-btn">add to cart</a>
+            </div>
         </div>
-        <div class="menu-card">
-        <img src="img/menu/3.jpg" alt="lily" class="menu-card-img">
-        <h3 class="menu-card-title">- lavender</h3>
-        <p class="menu-card-price">IDR 150k</p>
+
+        <!-- PRODUCT 3 -->
+        <div class="box">
+            <span class="discount">-10%</span>
+
+            <div class="image">
+                <img src="img/menu/3.jpg" alt="Lavender Bouquet">
+
+                <div class="product-bar">
+                    <h3>Lavender Bouquet</h3>
+                </div>
+
+                <div class="icons">
+                    <a href="#" class="fas fa-eye"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="price">234k <span>260k</span></div>
+                <a href="#" class="cart-btn">add to cart</a>
+            </div>
         </div>
-        <div class="menu-card">
-        <img src="img/menu/4.jpg" alt="lily" class="menu-card-img">
-        <h3 class="menu-card-title">- Sunflowers</h3>
-        <p class="menu-card-price">IDR 300k</p>
+
+        <!-- PRODUCT 4 -->
+        <div class="box">
+            <span class="discount">-10%</span>
+
+            <div class="image">
+                <img src="img/menu/4.jpg" alt="Sunflower Bouquet">
+
+                <div class="product-bar">
+                    <h3>Sunflower Bouquet</h3>
+                </div>
+
+                <div class="icons">
+                    <a href="#" class="fas fa-eye"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="price">216k <span>240k</span></div>
+                <a href="#" class="cart-btn">add to cart</a>
+            </div>
         </div>
-        <div class="menu-card">
-        <img src="img/menu/5.jpg" alt="lily" class="menu-card-img">
-        <h3 class="menu-card-title">- Daisy</h3>
-        <p class="menu-card-price">IDR 150k</p>
+
+        <!-- PRODUCT 5 -->
+        <div class="box">
+            <span class="discount">-10%</span>
+
+            <div class="image">
+                <img src="img/menu/5.jpg" alt="Daisy Bouquet">
+
+                <div class="product-bar">
+                    <h3>Daisy Bouquet</h3>
+                </div>
+
+                <div class="icons">
+                    <a href="#" class="fas fa-eye"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="price">198k <span>220k</span></div>
+                <a href="#" class="cart-btn">add to cart</a>
+            </div>
         </div>
-        <div class="menu-card">
-        <img src="img/menu/6.jpg" alt="lily" class="menu-card-img">
-        <h3 class="menu-card-title">- Mixedflowers</h3>
-        <p class="menu-card-price">IDR **00k</p>
+
+        <!-- PRODUCT 6 -->
+        <div class="box">
+            <span class="discount">-10%</span>
+
+            <div class="image">
+                <img src="img/menu/6.jpg" alt="Mixed Flower Bouquet">
+
+                <div class="product-bar">
+                    <h3>Mixed Flower Bouquet</h3>
+                </div>
+
+                <div class="icons">
+                    <a href="#" class="fas fa-eye"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="price">288k <span>320k</span></div>
+                <a href="#" class="cart-btn">add to cart</a>
+            </div>
         </div>
-      </div>
-      </section>
+
+    </div>
+</section>
       <!-- menusection end -->
+      <!-- product section start -->
+      <section class="products" id="products">
+        <h2><span>produk unggulan</span> kami</h2>
+        <p>Produk unggulan Aisha Flowers menghadirkan rangkaian bunga pilihan dengan komposisi warna yang serasi dan tampilan elegan. Dipadukan dengan model muslimah, bouquet ini memancarkan kesan anggun, lembut, dan berkelas sehingga cocok untuk berbagai momen spesial seperti wisuda, ulang tahun, maupun hadiah penuh makna.
+
+</p>
+<div class="row">
+  <div class="product-card">
+    <div class="product-icons">
+      <a href="#"><i data-feather="shopping-cart"></i></a>
+      <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+    </div>
+    <div class="product-image">
+      <img src="img/1.png" alt="product1">
+      <div class="product-content">
+        <h3>Sunflower</h3>
+        <div class="product-stars">
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star"></i>
+        </div>
+        <div class="product-price">IDR.150K <span>IDR.200K</span></div>
+      </div>
+    
+    </div>
+  </div>
+  <div class="product-card">
+    <div class="product-icons">
+      <a href="#"><i data-feather="shopping-cart"></i></a>
+      <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+    </div>
+    <div class="product-image">
+      <img src="img/2.png" alt="product1">
+      <div class="product-content">
+        <h3>Rose red</h3>
+        <div class="product-stars">
+          <i data-feather="star"class="star-full"></i>
+          <i data-feather="star"class="star-full"></i>
+          <i data-feather="star"class="star-full"></i>
+          <i data-feather="star"class="star-full"></i>
+          <i data-feather="star"></i>
+        </div>
+        <div class="product-price">IDR.200K <span>IDR.250k</span></div>
+      </div>
+    
+    </div>
+  </div>
+  <div class="product-card">
+    <div class="product-icons">
+      <a href="#"><i data-feather="shopping-cart"></i></a>
+      <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+    </div>
+    <div class="product-image">
+      <img src="img/3.png" alt="product1">
+      <div class="product-content">
+        <h3>Dahlia flowers</h3>
+        <div class="product-stars">
+          <i data-feather="star"class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+        </div>
+        <div class="product-price">IDR.300K <span>IDR.350K</span></div>
+      </div>
+    
+    </div>
+  </div>
+  <div class="product-card">
+    <div class="product-icons">
+      <a href="#"><i data-feather="shopping-cart"></i></a>
+      <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+    </div>
+    <div class="product-image">
+      <img src="img/4.png" alt="product1">
+      <div class="product-content">
+        <h3>Pink Rose</h3>
+        <div class="product-stars">
+          <i data-feather="star"class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star"></i>
+        </div>
+        <div class="product-price">IDR.150K <span>IDR.200K</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="product-card">
+    <div class="product-icons">
+      <a href="#"><i data-feather="shopping-cart"></i></a>
+      <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+    </div>
+    <div class="product-image">
+      <img src="img/5.png" alt="product1">
+      <div class="product-content">
+        <h3>Lily Flowers</h3>
+        <div class="product-stars">
+          <i data-feather="star"class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star"></i>
+        </div>
+        <div class="product-price">IDR.200K <span>IDR.250K</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="product-card">
+    <div class="product-icons">
+      <a href="#"><i data-feather="shopping-cart"></i></a>
+      <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+    </div>
+    <div class="product-image">
+      <img src="img/6.png" alt="product1">
+      <div class="product-content">
+        <h3>Daisy flowers</h3>
+        <div class="product-stars">
+          <i data-feather="star"class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star"></i>
+        </div>
+        <div class="product-price">IDR.250K <span>IDR.300K</span></div>
+      </div>
+    </div>
+  </div>
+
+      </section>
+      <!-- product section end -->
       
       <!-- contact section start -->
       <section id="contact" class="contact">
       <h2><span>Kontak </span>Kami</h2>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto, dolores.</p>
       <div class="row">
         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.743703741564!2d113.45776399999998!3d-7.155602999999993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd77e19102409eb%3A0x481371b8b659102d!2sUniversitas%20Islam%20Madura%20%2F%20UIM%20Pamekasan!5e0!3m2!1sid!2sid!4v1764336089230!5m2!1sid!2sid"  allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="maps"></iframe>
 
@@ -150,6 +436,29 @@
       </div>
     </footer>
     <!-- footer end -->
+     <!-- modal box item detail star -->
+      <div class="modal" id="item-detail-modal">
+        <div class="modal-container">
+          <a href="#" class="close-icon"><i data-feather="x"></i></a>
+          <div class="modal-content">
+            <img src="img/1.png" alt="product 1">
+            <div class="product-content">
+              <h3>Product 1</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam, illum soluta earum nesciunt dolore porro eaque maiores expedita omnis ipsa?</p>
+              <div class="product-stars">
+          <i data-feather="star"class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star"></i>
+        </div>
+        <div class="product-price">IDR.150K <span>IDR.200K</span></div>
+      <a href="#"><i data-feather="shopping-cart"></i><span>add to cart</span></a>
+      </div>
+      </div>
+        </div>
+          </div>
+     <!-- modal box item detail end -->
     
     <!-- feather icons -->
 <script>
